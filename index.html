@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="description" content="IEEE Computer Society events — student technology, thoughtful engineering, and a community that builds." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet" />
+    <script>
+      // Apply the saved/system theme before paint to prevent a theme flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem("ieee-theme");
+          var theme = saved === "light" || saved === "dark" ? saved : (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#0A0A0A" : "#FFFFFF");
+        } catch (_) { document.documentElement.dataset.theme = "dark"; }
+      })();
+    </script>
+    <title>NEXUS / 26 — IEEE Computer Society</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main style="max-width:680px;margin:15vh auto;padding:24px;font-family:Arial,sans-serif"><p>IEEE COMPUTER SOCIETY</p><h1>NEXUS / 26</h1><p>Build what should exist next. This interactive event page needs JavaScript for registration, tickets, calendars, and live tools.</p><p>For event details or manual registration, email <a href="mailto:cs.chapter@ieee.example">cs.chapter@ieee.example</a>.</p></main></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
